@@ -1,0 +1,47 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "A simple, collaborative task manager for individuals and teams.",
+      "data": {
+        "features": 6,
+        "user_stories": 7,
+        "must_have": [
+          "Task CRUD",
+          "List & Team Organization",
+          "Role\u2011Based Access Control"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "30 endpoints across 8 files",
+      "data": {
+        "endpoints": 30
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture covers most core features and follows the FastAPI conventions, but it misses several mandatory endpoints, lacks required pag",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 29,
+        "pagination_required": 5
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 79/100",
+      "data": {
+        "total_time": 41.19,
+        "can_export": true
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
